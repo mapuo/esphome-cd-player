@@ -17,7 +17,7 @@ substitutions:
   s_repeat_one: "One"
   s_repeat_all: "All"
   s_settings: "SETTINGS"
-  s_screen_toggle: 'SCREEN\nON/OFF'
+#  s_screen_toggle: 'SCREEN\nON/OFF'
   s_ota_updating: "Firmware update..."
   s_unit_h: "h"
   s_unit_m: "m"
@@ -29,4 +29,7 @@ substitutions:
   s_fmt_drive: "Drive: %s"
   s_fmt_serial: "S/N: %s"
   s_fmt_usb: "USB: %s"
-  s_fmt_time_btn: 'TIME\n%s'
+#  s_fmt_time_btn: 'TIME\n%s'
+  s_time_elapsed: "Elapsed"
+  s_time_remaining: "Left"
+  s_fmt_time_dir_btn: 'Counter\n%s'
