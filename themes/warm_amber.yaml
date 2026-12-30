@@ -1,0 +1,15 @@
+# themes/warm_amber.yaml
+substitutions:
+  c_bg: "0x120F0C"
+  c_card: "0x1F1A14"
+  c_btn: "0x2D251C"
+  c_border: "0x3D3226"
+  c_accent: "0xD97706"
+  c_accent_ink: "0x120F0C"
+  c_eject: "0x4A2018"
+  c_eject_ink: "0xFFF7ED"
+  c_info: "0xF59E0B"
+  c_ok: "0x22C55E"
+  c_ok_bg: "0x142A1C"
+  c_text: "0xFFF7ED"
+  c_muted: "0xC2A88A"

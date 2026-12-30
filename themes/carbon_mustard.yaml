@@ -1,0 +1,17 @@
+# themes/carbon_mustard.yaml
+substitutions:
+  c_bg: "0x141611"
+  c_card: "0x1E2019"
+  c_btn: "0x2A2D23"
+  c_border: "0x3A3E31"
+  c_accent: "0xFED766"
+  c_accent_ink: "0x1E2019"
+  c_eject: "0xA44A3F"
+#  c_eject: "0x8B382F"
+  c_eject_ink: "0x1E2019"
+#  c_eject_ink: "0xFAF6EB"
+  c_info: "0x46B1C9"
+  c_ok: "0x379634"
+  c_ok_bg: "0x182B17"
+  c_text: "0xFAF6EB"
+  c_muted: "0xB8B4A4"

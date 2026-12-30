@@ -1,0 +1,32 @@
+# i18n/en.yaml
+substitutions:
+  s_no_disc: "No disc"
+  s_no_disc_upper: "NO DISC"
+  s_playing: "Playing"
+  s_paused: "Paused"
+  s_stopped: "Stopped"
+  s_play: "Play"
+  s_pause: "Pause"
+  s_stop: "Stop"
+  s_eject: "Eject"
+  s_cancel: "CANCEL"
+  s_play_upper: "PLAY"
+  s_back: "BACK"
+  s_repeat: "Repeat"
+  s_repeat_off: "Off"
+  s_repeat_one: "One"
+  s_repeat_all: "All"
+  s_settings: "SETTINGS"
+  s_screen_toggle: 'SCREEN\nON/OFF'
+  s_ota_updating: "Firmware update..."
+  s_unit_h: "h"
+  s_unit_m: "m"
+  s_unit_s: "s"
+  s_fmt_track_pos: "Track %02u / %02u"
+  s_fmt_track_fallback: "Track %u of %u"
+  s_fmt_repeat_status: "Repeat %s"
+  s_fmt_repeat_btn: 'REPEAT\n%s'
+  s_fmt_drive: "Drive: %s"
+  s_fmt_serial: "S/N: %s"
+  s_fmt_usb: "USB: %s"
+  s_fmt_time_btn: 'TIME\n%s'

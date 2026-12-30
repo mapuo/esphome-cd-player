@@ -1,0 +1,27 @@
+font:
+  - file:
+      type: web
+      url: https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSans/hinted/ttf/NotoSans-Medium.ttf
+    id: ui_14
+    size: 14
+    glyphs: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿАБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЬЮЯабвгдежзийклмнопрстуфхцчшщъьюя№.:,;-_/()%+!?&'\" "
+
+  - file:
+      type: web
+      url: https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Regular.ttf
+    id: mono_14
+    size: 13
+    glyphs: "0123456789:/hmsчмс-% []TRKCDALOE"
+
+  - file:
+      type: web
+      url: https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.64.0/dist/fonts/tabler-icons.ttf
+    id: tabler_20
+    size: 20
+    glyphs:
+      - "\U0000efbc"  # player-eject
+      - "\U0000ed4a"  # player-stop
+      - "\U0000ed48"  # player-track-prev
+      - "\U0000ed46"  # player-play
+      - "\U0000ed45"  # player-pause
+      - "\U0000ed49"  # player-track-next
