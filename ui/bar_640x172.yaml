@@ -63,3 +63,6 @@ font:
       - "\U0000ed46"  # player-play
       - "\U0000ed45"  # player-pause
       - "\U0000ed49"  # player-track-next
+      - "\U0000f18e"  # repeat-off
+      - "\U0000eb72"  # repeat-all
+      - "\U0000eb71"  # repeat-one
